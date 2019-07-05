@@ -4,7 +4,7 @@
 `用户`: admin
 `密码`：test
 
-[vm06.soaringlab.top:9001](vm06.soaringlab.top:9001)
+vm06.soaringlab.top:9001
 
 vm06.soaringlab.top:9011
 
@@ -24,14 +24,9 @@ ssh vm06.soaringlab.top
 进入L2L目录下
 ./deploy
 
-- 查看状态:
-htop
+- 查看状态: htop,如果cpu基本没被占用，就启动完成
 
-如果cpu基本没被占用，就启动完成
-
-## `停止`:
-进入L2L目录下
-./shutdown
+- `停止`:进入L2L目录下./shutdown
 
 
 ## error msg

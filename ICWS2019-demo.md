@@ -28,7 +28,19 @@ ssh vm06.soaringlab.top
 
 - `停止`:进入L2L目录下./shutdown
 
-
+# 配置host
+打开/etc/hosts
+添加:
+10.141.209.196 ssp-vessel-iot
+10.141.209.196 ssp-vessel
+10.141.209.196 ssp-manager
+10.141.209.196 ssp-supplier
+10.141.209.196 ssp-logistics
+10.141.209.196 ssp-vmc
+10.141.209.196 ssp-msc
+10.141.209.196 ssp-slc
+10.141.209.196 ssp-lvc
+10.141.209.196 collaboration-monitor
 ## error msg
 @lzhang
 

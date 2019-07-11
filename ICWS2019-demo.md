@@ -56,9 +56,3 @@ echo '
 ```
 ## error msg
 @lzhang
-
-# Logistics
-@qlxie
-
-## error msg
-@lzhang

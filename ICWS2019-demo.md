@@ -34,7 +34,7 @@ cd /home/bqzhu/L2L
 - `停止`:进入L2L目录下./shutdown
 ```
 cd /home/bqzhu/L2L/
-shutdown
+./shutdown
 ```
 
 ## 配置host
